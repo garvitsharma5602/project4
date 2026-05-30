@@ -1,0 +1,263 @@
+.project-details-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Actions Header */
+.details-action-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.back-btn {
+  font-weight: 600;
+  gap: 6px;
+}
+
+.project-id-badge {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+/* Layout Grid */
+.details-layout-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.details-main-panel {
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.details-header-section {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.details-header-section h2 {
+  font-size: 1.8rem;
+  font-weight: 800;
+}
+
+.details-client {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.details-divider {
+  height: 1px;
+  background: var(--border-color);
+  width: 100%;
+}
+
+.details-section h3 {
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+  color: var(--text-primary);
+}
+
+.details-description-text {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* Interactive Checklists */
+.milestones-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.milestones-counter {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.milestones-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.milestone-item-label {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 18px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  background: var(--bg-secondary);
+  transition: all var(--transition-speed);
+  user-select: none;
+}
+
+.milestone-item-label:hover {
+  background: var(--bg-tertiary);
+  border-color: var(--accent);
+  transform: translateX(2px);
+}
+
+.milestone-checkbox {
+  display: none;
+}
+
+.checkbox-visual {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid var(--text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-secondary);
+  transition: all var(--transition-speed);
+  flex-shrink: 0;
+}
+
+.milestone-item-label.checked .checkbox-visual {
+  border-color: var(--success);
+  background: var(--success-bg);
+}
+
+.success-icon {
+  color: var(--success);
+}
+
+.milestone-text {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  transition: all var(--transition-speed);
+}
+
+.milestone-item-label.checked .milestone-text {
+  color: var(--text-muted);
+  text-decoration: line-through;
+}
+
+/* Sidebar Widgets */
+.details-side-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Radial Progress Tracker */
+.status-progress-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+}
+
+.radial-progress-wrapper {
+  position: relative;
+  width: 140px;
+  height: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.radial-progress-svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.radial-track {
+  fill: none;
+  stroke: var(--bg-tertiary);
+  stroke-width: 8px;
+}
+
+.radial-fill {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 8px;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  filter: drop-shadow(0 0 4px var(--accent-glow));
+}
+
+.radial-text {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 800;
+  fill: var(--text-primary);
+  transform: rotate(90deg);
+  transform-origin: center;
+}
+
+.status-badge-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.status-badge {
+  font-size: 0.85rem;
+  padding: 6px 16px;
+}
+
+/* Team Info Card */
+.side-info-card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: left;
+}
+
+.side-info-row {
+  display: flex;
+  gap: 12px;
+}
+
+.side-lbl {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.side-val {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.team-names {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.team-member-name {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+/* Tablet & Mobile adjustment */
+@media (max-width: 1024px) {
+  .details-layout-grid {
+    grid-template-columns: 1fr;
+  }
+}
